@@ -1,0 +1,17 @@
+{
+  "short_name": "NutriScan",
+  "name": "NutriScan AI Food Tracker",
+  "description": "AI-powered nutrition tracking and analysis",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2921/2921822.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#f0fdf4",
+  "background_color": "#f0fdf4",
+  "orientation": "portrait"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "摄入计算器",
+  "description": "一款简洁美观的食物营养查询与摄入记录工具，利用 AI 快速分析食物每 100g 的营养成分。",
+  "requestFramePermissions": []
+}
